@@ -9,7 +9,7 @@ Fullstack developer transitioning into **cybersecurity**. I build things for the
 - 🎯 Focused on network security and offensive/defensive techniques
 - 📡 Studying **CCNA** (Jeremy IT Lab) and **CompTIA Security+**
 - 💻 Background in fullstack development — JavaScript, Next.js, Node.js
-- 📝 Writing technical notes on networking and web dev at my [blog](https://github.com/Shiraukha/portfolio_rafa_cardell)
+- 📝 Writing technical notes on networking and web dev on my blog
 
 ---
 
@@ -38,7 +38,7 @@ Fullstack developer transitioning into **cybersecurity**. I build things for the
 
 ## Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Shiraukha&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Shiraukha&show_icons=true&theme=dark&hide_border=true&count_private=true&hide_title=true)
 
 ---
 
